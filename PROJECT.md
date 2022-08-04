@@ -1,3 +1,0 @@
-## WIREFRAME
-
-## DB SCHEMA
