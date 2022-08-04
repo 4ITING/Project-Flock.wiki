@@ -1,4 +1,5 @@
-## Requirements
+### Basic Requirements
+---
 - 회원 가입 및 로그인
 - User 개인의 My Page
   - 남겼던 Comment History
