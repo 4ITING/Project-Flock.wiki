@@ -2,6 +2,6 @@
 ### TEAM
 * [Members](https://github.com/4ITING/Flock/wiki/TEAM-MEMBERS)
 ### PROJECT
-* [Requirements]
+* [Requirements](https://github.com/4ITING/Flock/wiki/REQUIREMENTS)
 * [Wireframe](https://github.com/4ITING/Flock/wiki/WIREFRAME)
 * [DB Schema](https://github.com/4ITING/Flock/wiki/DB-SCHEMA)
